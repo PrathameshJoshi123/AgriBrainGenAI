@@ -1,0 +1,50 @@
+{
+  "invocationId": "e-55a2f7b4-8e1d-4c11-9d80-3f2a4e7b02f9",
+  "status": "finalized",
+  "report_data": {
+    "diagnosis": {
+      "disease": "Early Blight",
+      "chemical_solution": "Mancozeb",
+      "organic_solution": "Neem oil spray"
+    },
+    "compliance": {
+      "eu_export_status": "Banned in EU",
+      "recommendation": "Use Neem oil spray (20-30ml/20L + 5ml soap) for EU exports",
+      "safety_gear": ["Nitrile gloves", "N95 mask"],
+      "tank_dose": "50-60g Mancozeb/20L"
+    },
+    "economics": {
+      "mandi_price": "₹20/kg",
+      "potential_savings": "₹100,000",
+      "decision": "PROCEED"
+    },
+    "tutorial": {
+      "video_title": "How to control disease of tomato crop #farming",
+      "video_url": "https://www.youtube.com/watch?v=OYaHs1ypeBU",
+      "application_tip": "Apply Mancozeb or Neem oil spray early in the morning or late afternoon to avoid leaf burn and ensure better absorption."
+    },
+    "weather": {
+      "spray_advice": {
+        "spray_time": "Yes",
+        "conditions": {
+          "precipitation": "0.0 mm (No rain for next 3 days)",
+          "daytime_temperature_range": "26.5°C to 27.3°C (ideal for spraying)",
+          "humidity_range": "60-63% (moderate, acceptable for spraying)"
+        },
+        "recommendations": [
+          {
+            "best_time": "Early morning or late afternoon",
+            "reason": "Avoid high temperatures and ensure better absorption"
+          },
+          {
+            "solution_choice": "Chemical (Mancozeb) or Organic (Neem oil)",
+            "note": "Both can be applied effectively under current conditions"
+          },
+          {
+            "humidity_warning": "Monitor humidity; avoid spraying if humidity rises significantly to prevent fungal growth"
+          }
+        ]
+      }
+    }
+  }
+}

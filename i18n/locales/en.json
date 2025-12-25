@@ -1,0 +1,125 @@
+{
+  "onboarding": {
+    "slide1": {
+      "title": "Scan & Detect",
+      "subtitle": "Identify diseases instantly."
+    },
+    "slide2": {
+      "title": "Smart Treatment",
+      "subtitle": "Safety & dosage guides."
+    },
+    "slide3": {
+      "title": "Maximize Profit",
+      "subtitle": "Check costs before spraying."
+    },
+    "getStarted": "Get Started"
+  },
+  "common": {
+    "appName": "AgriBrain",
+    "back": "Back",
+    "next": "Next",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "loading": "Loading..."
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "welcomeBack": "Welcome Back",
+    "loginSubtitle": "Sign in to continue",
+    "createAccount": "Create Account",
+    "signupSubtitle": "Register to get started",
+    "email": "Email",
+    "emailPlaceholder": "Enter your email",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Re-enter your password",
+    "name": "Full Name",
+    "namePlaceholder": "Enter your full name",
+    "phone": "Phone Number",
+    "phonePlaceholder": "Enter 10-digit phone number",
+    "location": "Village/City",
+    "locationPlaceholder": "Enter your village or city",
+    "state": "State",
+    "statePlaceholder": "Enter your state",
+    "noAccount": "Don't have an account?",
+    "signupNow": "Sign up now",
+    "hasAccount": "Already have an account?",
+    "loginNow": "Login now",
+    "error": "Error",
+    "fillAllFields": "Please fill all required fields",
+    "invalidEmail": "Please enter a valid email address",
+    "invalidPhone": "Please enter a valid 10-digit phone number",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "passwordMismatch": "Passwords do not match",
+    "invalidCredentials": "Invalid email or password",
+    "emailExists": "An account with this email already exists",
+    "loginFailed": "Login failed. Please try again.",
+    "signupFailed": "Registration failed. Please try again."
+  },
+  "scan": {
+    "title": "Scan Plant",
+    "takePhoto": "Take Photo",
+    "chooseFromGallery": "Choose from Gallery",
+    "liveCamera": "Live Camera",
+    "analyzing": "Analyzing...",
+    "scanInstructions": "Position the plant leaf in the camera frame",
+    "noCamera": "No camera device found",
+    "cameraPermission": "Camera permission is required",
+    "prediction": "Prediction",
+    "confidence": "Confidence",
+    "captureAndAnalyze": "Capture & Analyze",
+    "backToSelection": "Back to Selection"
+  },
+  "result": {
+    "title": "Disease Analysis",
+    "disease": "Disease Detected",
+    "confidence": "Confidence",
+    "treatment": "Treatment",
+    "prevention": "Prevention",
+    "scanAgain": "Scan Again",
+    "healthy": "Healthy Plant",
+    "healthyMessage": "Your plant appears to be healthy!"
+  },
+  "features": {
+    "title": "Features",
+    "realTimeDetection": "Real-time disease detection",
+    "aiPowered": "AI-powered analysis",
+    "treatmentRecommendations": "Treatment recommendations"
+  },
+  "form": {
+    "title": "Crop Details",
+    "subtitle": "Tell us about your farming",
+    "welcome": "Welcome",
+    "cropType": "Type of Crops",
+    "selectCrop": "Select crop type",
+    "goal": "Your Goal",
+    "selectGoal": "Select your goal",
+    "preferredLanguage": "Preferred Language",
+    "selectLanguage": "Select your preferred language",
+    "submit": "Continue",
+    "error": "Error",
+    "fillAllFields": "Please fill all required fields",
+    "voiceInstructions": "Tap the mic button to fill fields using your voice",
+    "voiceError": "Voice Error",
+    "voiceErrorMessage": "Could not recognize speech. Please try again.",
+    "voiceNotSupported": "Voice recognition is not supported on this device",
+    "crops": {
+      "tomato": "Tomato",
+      "potato": "Potato",
+      "onion": "Onion",
+      "wheat": "Wheat",
+      "rice": "Rice",
+      "cotton": "Cotton",
+      "sugarcane": "Sugarcane",
+      "soybean": "Soybean",
+      "other": "Other"
+    },
+    "goals": {
+      "export": "Export to other countries",
+      "local": "Sell in nearby market",
+      "both": "Both export and local sale"
+    }
+  }
+}

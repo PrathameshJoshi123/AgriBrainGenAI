@@ -1,0 +1,125 @@
+{
+  "onboarding": {
+    "slide1": {
+      "title": "स्कॅन आणि ओळखा",
+      "subtitle": "रोग त्वरित ओळखा."
+    },
+    "slide2": {
+      "title": "योग्य उपचार मिळवा",
+      "subtitle": "सुरक्षा आणि डोस मार्गदर्शक."
+    },
+    "slide3": {
+      "title": "नफा वाढवा",
+      "subtitle": "फवारणीपूर्वी खर्च तपासा."
+    },
+    "getStarted": "सुरू करा"
+  },
+  "common": {
+    "appName": "अॅग्रीब्रेन",
+    "back": "मागे",
+    "next": "पुढे",
+    "cancel": "रद्द करा",
+    "confirm": "पुष्टी करा",
+    "loading": "लोड होत आहे..."
+  },
+  "auth": {
+    "login": "लॉग इन",
+    "signup": "साइन अप",
+    "welcomeBack": "पुन्हा स्वागत आहे",
+    "loginSubtitle": "सुरू ठेवण्यासाठी साइन इन करा",
+    "createAccount": "खाते तयार करा",
+    "signupSubtitle": "सुरू करण्यासाठी नोंदणी करा",
+    "email": "ईमेल",
+    "emailPlaceholder": "तुमचा ईमेल टाका",
+    "password": "पासवर्ड",
+    "passwordPlaceholder": "तुमचा पासवर्ड टाका",
+    "confirmPassword": "पासवर्डची पुष्टी करा",
+    "confirmPasswordPlaceholder": "पासवर्ड पुन्हा टाका",
+    "name": "पूर्ण नाव",
+    "namePlaceholder": "तुमचे पूर्ण नाव टाका",
+    "phone": "फोन नंबर",
+    "phonePlaceholder": "10 अंकी फोन नंबर टाका",
+    "location": "गाव/शहर",
+    "locationPlaceholder": "तुमचे गाव किंवा शहर टाका",
+    "state": "राज्य",
+    "statePlaceholder": "तुमचे राज्य टाका",
+    "noAccount": "खाते नाही?",
+    "signupNow": "आता साइन अप करा",
+    "hasAccount": "आधीच खाते आहे?",
+    "loginNow": "आता लॉग इन करा",
+    "error": "त्रुटी",
+    "fillAllFields": "कृपया सर्व आवश्यक फील्ड भरा",
+    "invalidEmail": "कृपया वैध ईमेल पत्ता टाका",
+    "invalidPhone": "कृपया वैध 10 अंकी फोन नंबर टाका",
+    "passwordTooShort": "पासवर्ड किमान 6 वर्णांचा असावा",
+    "passwordMismatch": "पासवर्ड जुळत नाहीत",
+    "invalidCredentials": "अवैध ईमेल किंवा पासवर्ड",
+    "emailExists": "या ईमेलवर आधीच खाते अस्तित्वात आहे",
+    "loginFailed": "लॉग इन अयशस्वी. कृपया पुन्हा प्रयत्न करा.",
+    "signupFailed": "नोंदणी अयशस्वी. कृपया पुन्हा प्रयत्न करा."
+  },
+  "scan": {
+    "title": "वनस्पती स्कॅन करा",
+    "takePhoto": "फोटो काढा",
+    "chooseFromGallery": "गॅलरीमधून निवडा",
+    "liveCamera": "लाइव्ह कॅमेरा",
+    "analyzing": "विश्लेषण होत आहे...",
+    "scanInstructions": "वनस्पतीचे पान कॅमेरा फ्रेममध्ये ठेवा",
+    "noCamera": "कॅमेरा डिव्हाइस सापडले नाही",
+    "cameraPermission": "कॅमेरा परवानगी आवश्यक आहे",
+    "prediction": "अंदाज",
+    "confidence": "विश्वासार्हता",
+    "captureAndAnalyze": "कॅप्चर आणि विश्लेषण करा",
+    "backToSelection": "निवडीवर परत जा"
+  },
+  "result": {
+    "title": "रोग विश्लेषण",
+    "disease": "रोग आढळला",
+    "confidence": "विश्वासार्हता",
+    "treatment": "उपचार",
+    "prevention": "प्रतिबंध",
+    "scanAgain": "पुन्हा स्कॅन करा",
+    "healthy": "निरोगी वनस्पती",
+    "healthyMessage": "तुमची वनस्पती निरोगी दिसते!"
+  },
+  "features": {
+    "title": "वैशिष्ट्ये",
+    "realTimeDetection": "रिअल-टाइम रोग ओळख",
+    "aiPowered": "AI-चालित विश्लेषण",
+    "treatmentRecommendations": "उपचार शिफारसी"
+  },
+  "form": {
+    "title": "पिकाचे तपशील",
+    "subtitle": "तुमच्या शेतीबद्दल सांगा",
+    "welcome": "स्वागत आहे",
+    "cropType": "पिकाचा प्रकार",
+    "selectCrop": "पीक प्रकार निवडा",
+    "goal": "तुमचे ध्येय",
+    "selectGoal": "तुमचे ध्येय निवडा",
+    "preferredLanguage": "पसंतीची भाषा",
+    "selectLanguage": "तुमची पसंतीची भाषा निवडा",
+    "submit": "पुढे चला",
+    "error": "त्रुटी",
+    "fillAllFields": "कृपया सर्व आवश्यक फील्ड भरा",
+    "voiceInstructions": "आवाजाने फील्ड भरण्यासाठी माइक बटण दाबा",
+    "voiceError": "आवाज त्रुटी",
+    "voiceErrorMessage": "आवाज ओळखता आला नाही. कृपया पुन्हा प्रयत्न करा.",
+    "voiceNotSupported": "या डिव्हाइसवर आवाज ओळख समर्थित नाही",
+    "crops": {
+      "tomato": "टोमॅटो",
+      "potato": "बटाटा",
+      "onion": "कांदा",
+      "wheat": "गहू",
+      "rice": "तांदूळ",
+      "cotton": "कापूस",
+      "sugarcane": "ऊस",
+      "soybean": "सोयाबीन",
+      "other": "इतर"
+    },
+    "goals": {
+      "export": "इतर देशांना निर्यात",
+      "local": "जवळच्या बाजारात विक्री",
+      "both": "निर्यात आणि स्थानिक विक्री दोन्ही"
+    }
+  }
+}

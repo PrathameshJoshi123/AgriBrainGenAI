@@ -1,0 +1,125 @@
+{
+  "onboarding": {
+    "slide1": {
+      "title": "स्कैन और पहचानें",
+      "subtitle": "तुरंत रोग पहचानें।"
+    },
+    "slide2": {
+      "title": "सही इलाज पाएं",
+      "subtitle": "सुरक्षा और मात्रा गाइड।"
+    },
+    "slide3": {
+      "title": "मुनाफा बढ़ाएं",
+      "subtitle": "छिड़काव से पहले लागत देखें।"
+    },
+    "getStarted": "शुरू करें"
+  },
+  "common": {
+    "appName": "एग्रीब्रेन",
+    "back": "वापस",
+    "next": "अगला",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "loading": "लोड हो रहा है..."
+  },
+  "auth": {
+    "login": "लॉग इन",
+    "signup": "साइन अप",
+    "welcomeBack": "वापस स्वागत है",
+    "loginSubtitle": "जारी रखने के लिए साइन इन करें",
+    "createAccount": "खाता बनाएं",
+    "signupSubtitle": "शुरू करने के लिए पंजीकरण करें",
+    "email": "ईमेल",
+    "emailPlaceholder": "अपना ईमेल दर्ज करें",
+    "password": "पासवर्ड",
+    "passwordPlaceholder": "अपना पासवर्ड दर्ज करें",
+    "confirmPassword": "पासवर्ड की पुष्टि करें",
+    "confirmPasswordPlaceholder": "पासवर्ड फिर से दर्ज करें",
+    "name": "पूरा नाम",
+    "namePlaceholder": "अपना पूरा नाम दर्ज करें",
+    "phone": "फोन नंबर",
+    "phonePlaceholder": "10 अंकों का फोन नंबर दर्ज करें",
+    "location": "गांव/शहर",
+    "locationPlaceholder": "अपना गांव या शहर दर्ज करें",
+    "state": "राज्य",
+    "statePlaceholder": "अपना राज्य दर्ज करें",
+    "noAccount": "खाता नहीं है?",
+    "signupNow": "अभी साइन अप करें",
+    "hasAccount": "पहले से खाता है?",
+    "loginNow": "अभी लॉग इन करें",
+    "error": "त्रुटि",
+    "fillAllFields": "कृपया सभी आवश्यक फ़ील्ड भरें",
+    "invalidEmail": "कृपया एक वैध ईमेल पता दर्ज करें",
+    "invalidPhone": "कृपया एक वैध 10 अंकों का फोन नंबर दर्ज करें",
+    "passwordTooShort": "पासवर्ड कम से कम 6 वर्णों का होना चाहिए",
+    "passwordMismatch": "पासवर्ड मेल नहीं खाते",
+    "invalidCredentials": "अमान्य ईमेल या पासवर्ड",
+    "emailExists": "इस ईमेल से पहले से एक खाता मौजूद है",
+    "loginFailed": "लॉग इन विफल। कृपया पुनः प्रयास करें।",
+    "signupFailed": "पंजीकरण विफल। कृपया पुनः प्रयास करें।"
+  },
+  "scan": {
+    "title": "पौधा स्कैन करें",
+    "takePhoto": "फोटो लें",
+    "chooseFromGallery": "गैलरी से चुनें",
+    "liveCamera": "लाइव कैमरा",
+    "analyzing": "विश्लेषण हो रहा है...",
+    "scanInstructions": "पौधे की पत्ती को कैमरा फ्रेम में रखें",
+    "noCamera": "कोई कैमरा नहीं मिला",
+    "cameraPermission": "कैमरा की अनुमति आवश्यक है",
+    "prediction": "पूर्वानुमान",
+    "confidence": "विश्वसनीयता",
+    "captureAndAnalyze": "कैप्चर और विश्लेषण करें",
+    "backToSelection": "वापस चयन पर जाएं"
+  },
+  "result": {
+    "title": "रोग विश्लेषण",
+    "disease": "रोग पाया गया",
+    "confidence": "विश्वसनीयता",
+    "treatment": "उपचार",
+    "prevention": "रोकथाम",
+    "scanAgain": "फिर से स्कैन करें",
+    "healthy": "स्वस्थ पौधा",
+    "healthyMessage": "आपका पौधा स्वस्थ दिखता है!"
+  },
+  "features": {
+    "title": "विशेषताएं",
+    "realTimeDetection": "रीयल-टाइम रोग पहचान",
+    "aiPowered": "AI-संचालित विश्लेषण",
+    "treatmentRecommendations": "उपचार सिफारिशें"
+  },
+  "form": {
+    "title": "फसल विवरण",
+    "subtitle": "अपनी खेती के बारे में बताएं",
+    "welcome": "स्वागत है",
+    "cropType": "फसल का प्रकार",
+    "selectCrop": "फसल का प्रकार चुनें",
+    "goal": "आपका लक्ष्य",
+    "selectGoal": "अपना लक्ष्य चुनें",
+    "preferredLanguage": "पसंदीदा भाषा",
+    "selectLanguage": "अपनी पसंदीदा भाषा चुनें",
+    "submit": "जारी रखें",
+    "error": "त्रुटि",
+    "fillAllFields": "कृपया सभी आवश्यक फ़ील्ड भरें",
+    "voiceInstructions": "आवाज से फ़ील्ड भरने के लिए माइक बटन दबाएं",
+    "voiceError": "आवाज त्रुटि",
+    "voiceErrorMessage": "आवाज पहचान नहीं हो सकी। कृपया पुनः प्रयास करें।",
+    "voiceNotSupported": "इस डिवाइस पर आवाज पहचान समर्थित नहीं है",
+    "crops": {
+      "tomato": "टमाटर",
+      "potato": "आलू",
+      "onion": "प्याज",
+      "wheat": "गेहूं",
+      "rice": "चावल",
+      "cotton": "कपास",
+      "sugarcane": "गन्ना",
+      "soybean": "सोयाबीन",
+      "other": "अन्य"
+    },
+    "goals": {
+      "export": "अन्य देशों में निर्यात",
+      "local": "पास के बाजार में बेचना",
+      "both": "निर्यात और स्थानीय बिक्री दोनों"
+    }
+  }
+}
