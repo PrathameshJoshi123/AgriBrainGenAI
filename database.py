@@ -6,10 +6,10 @@ import sys
 # ENTER YOUR RAW CREDENTIALS BELOW (NO < > BRACKETS)
 # ----------------------------------------------------------------
 # 1. Your MongoDB Username (e.g., harsh)
-username = "harsh123" 
+username = "USERNAME" 
 
 # 2. Your MongoDB Password (e.g., Password@123)
-password = "Harsh@42774" 
+password = "Password" 
 
 # 3. Your Cluster Address (copy from Atlas URL)
 # It is the part AFTER '@' and BEFORE '/'. 
